@@ -90,7 +90,7 @@ It helps users understand content distribution, identify patterns, and improve t
 
 12. 🖼️ Screenshots / Dashboard Preview.
 
-Dashboard Preview:-() 
+Dashboard Preview:-(https://github.com/saket07yadav/Netflix_Project/blob/main/Netflix_Content_Analysis_Dashboard.pbit) 
 
 ⭐ If you find this project useful, don't forget to explore the repository and share your feedback!
 
