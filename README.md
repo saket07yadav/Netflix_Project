@@ -81,14 +81,7 @@ It helps users understand content distribution, identify patterns, and improve t
 - Analyze content release patterns.
 - Convert raw data into meaningful visual insights.
 
-10. 🚀 How to Use
-
-1. Download or clone this repository.
-2. Open the `.pbix` file using Power BI Desktop.
-3. Refresh the dataset if required.
-4. Explore the dashboard using interactive filters and visuals.
-
-11. 🖼️ Screenshots / Dashboard Preview.
+10. 🖼️ Screenshots / Dashboard Preview.
 
 Dashboard Preview:-(https://github.com/saket07yadav/Netflix_Project/blob/main/Netflix_Content_Analysis_Dashboard.pbit) 
 
